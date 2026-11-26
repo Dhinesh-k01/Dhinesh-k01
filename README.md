@@ -1,10 +1,19 @@
-- 👋 Hi, I’m @Dhinesh-k01
-- 👀 I’m interested in Front End Developing
-- 🌱 I’m currently learning React.js, Node.js, MongoDB ... 
-- 💞️ I’m looking to collaborate on ...
-- 📫 Gmail : dhineshkumar1222710@gmail.com
+# 👋 Hi, I'm Dhinesh Kumar (@Dhinesh-k01)
 
-<!---
-Dhinesh-k01/Dhinesh-k01 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+💻 I'm a **Full Stack Developer** passionate about building responsive, user-friendly web applications.
+
+- 👀 **Interested in:** Full Stack Web Development, Frontend Development & Backend Development.
+- 🌱 **Currently Learning:** Java, AWS Cloud Computing and Data Structures & Algorithms (DSA).
+- 🛠️ **Frontend:** HTML, CSS, JavaScript (ES6+), TypeScript, React.js, Redux, Material UI (MUI).
+- ⚙️ **Backend:** Node.js, Express.js, REST APIs, JWT Authentication.
+- 🗄️ **Database:** MySQL and Stored Procedures.
+- 🔧 **Tools:** Git, GitHub, VS Code, Postman, Antigravity.
+- 💞️ **Looking to collaborate on:** Web development projects, open-source contributions, and real-world application development.
+- 📫 **Email:** dhineshkumar1222710@gmail.com
+
+### 🚀 My Goal
+Continuously improving my programming skills, exploring new technologies, and building practical applications that solve real-world problems.
+
+---
+
+⭐ Feel free to explore my repositories and connect with me!
